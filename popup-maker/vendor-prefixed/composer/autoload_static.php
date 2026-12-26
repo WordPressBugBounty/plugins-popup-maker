@@ -4,7 +4,7 @@
 
 namespace PopupMaker\Vendor\Composer\Autoload;
 
-class ComposerStaticInitb0da6eed9511452133f30fb82999a93f
+class ComposerStaticInita4f76f88179b827789bd68c720a02834
 {
     public static $prefixLengthsPsr4 = array (
         'P' =>
@@ -153,10 +153,10 @@ class ComposerStaticInitb0da6eed9511452133f30fb82999a93f
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitb0da6eed9511452133f30fb82999a93f::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitb0da6eed9511452133f30fb82999a93f::$prefixDirsPsr4;
-            $loader->prefixesPsr0 = ComposerStaticInitb0da6eed9511452133f30fb82999a93f::$prefixesPsr0;
-            $loader->classMap = ComposerStaticInitb0da6eed9511452133f30fb82999a93f::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInita4f76f88179b827789bd68c720a02834::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInita4f76f88179b827789bd68c720a02834::$prefixDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInita4f76f88179b827789bd68c720a02834::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInita4f76f88179b827789bd68c720a02834::$classMap;
 
         }, null, ClassLoader::class);
     }

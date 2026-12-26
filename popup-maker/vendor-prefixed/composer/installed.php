@@ -4,7 +4,7 @@
     'name' => 'popupmaker/popup-maker',
     'pretty_version' => 'dev-master',
     'version' => 'dev-master',
-    'reference' => '5709c29f3787e1ce46a6b73e8f29af91a0f3e5e9',
+    'reference' => '65574f6bfa1637f4a0f53a9b3f7a9a24f2cc1271',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 
